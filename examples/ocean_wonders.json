@@ -1,0 +1,35 @@
+{
+  "title": "The Wonders of the Ocean",
+  "scenes": [
+    {
+      "narration": "The ocean covers over 70% of our planet, yet we have explored less than 5% of it.",
+      "image_prompt": "A breathtaking aerial view of the deep blue ocean stretching to the horizon, crystal clear water with sunlight reflecting off gentle waves",
+      "keywords": ["ocean", "planet", "explore"],
+      "mood": "cool"
+    },
+    {
+      "narration": "The Mariana Trench is the deepest point on Earth, reaching nearly 11 kilometers below sea level.",
+      "image_prompt": "A dramatic deep ocean trench with bioluminescent creatures glowing in the dark abyss, underwater photography style",
+      "keywords": ["trench", "deep", "extreme"],
+      "mood": "dark"
+    },
+    {
+      "narration": "Coral reefs support 25% of all marine species despite covering less than 1% of the ocean floor.",
+      "image_prompt": "A vibrant colorful coral reef teeming with tropical fish, sea turtles, and diverse marine life in crystal clear tropical water",
+      "keywords": ["coral", "reef", "biodiversity"],
+      "mood": "bright"
+    },
+    {
+      "narration": "The ocean produces over 50% of the world's oxygen through phytoplankton photosynthesis.",
+      "image_prompt": "Microscopic phytoplankton glowing green in ocean water under microscope view, scientific visualization style",
+      "keywords": ["oxygen", "phytoplankton", "life"],
+      "mood": "nature"
+    },
+    {
+      "narration": "Protecting our oceans is not just about marine life, it is about securing the future of our entire planet.",
+      "image_prompt": "A person standing on a rocky shore watching a beautiful sunset over the ocean, silhouette against golden and orange sky, hopeful atmosphere",
+      "keywords": ["protect", "future", "hope"],
+      "mood": "warm"
+    }
+  ]
+}

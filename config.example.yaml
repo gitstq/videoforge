@@ -1,0 +1,43 @@
+# VideoForge Configuration Example
+# Copy this file to 'videoforge.yaml' and fill in your API keys
+
+# LLM Configuration (for script generation)
+llm:
+  provider: openai          # openai, deepseek, qwen, ollama
+  api_key: "your-api-key"   # Set via env: VIDEOFORGE_LLM_API_KEY
+  base_url: "https://api.openai.com/v1"
+  model: gpt-4o-mini        # gpt-4o, gpt-4o-mini, deepseek-chat, qwen-turbo
+  temperature: 0.7
+  max_tokens: 2000
+
+# TTS Configuration (for voice narration)
+tts:
+  provider: edge            # edge (free), openai
+  voice: zh-CN-YunxiNeural  # Edge TTS voice name
+  speed: 1.0
+  pitch: 1.0
+
+# Image Generation Configuration
+image:
+  provider: openai          # openai, none (placeholder mode)
+  api_key: "your-api-key"   # Set via env: VIDEOFORGE_IMAGE_API_KEY
+  model: dall-e-3
+  size: "1024x1024"
+  style: vivid
+  quality: standard
+
+# Video Output Configuration
+video:
+  fps: 24
+  resolution: "1080x1920"   # 1080x1920 (portrait), 1080x1080 (square), 1920x1080 (landscape)
+  bgm_volume: 0.15
+  bgm_path: ""              # Path to background music file
+  accent_color: "#FF6B35"
+  text_color: "#FFFFFF"
+
+# Pipeline Configuration
+pipeline:
+  n_scenes: 5               # Number of scenes per video
+  content_style: knowledge  # knowledge, story, emotional, tech, lifestyle
+  language: zh-CN           # zh-CN, en-US
+  output_dir: output
